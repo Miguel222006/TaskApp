@@ -1,0 +1,15 @@
+<!-- <p>task-list works!</p> -->
+<div class="task-list-container">
+  <h1>TaskApp</h1>
+  
+  <app-task-input (newTask)="onNewTask($event)"></app-task-input>
+  
+  <div class="tasks-grid">
+    <div *ngFor="let task of tasks" class="task-card">
+      <button class="btn-delete" (click)="deleteTask(task.id)">×</button>
+      <h3>{{ task.name }}</h3>
+      <p><strong>Estado:</strong> {{ task.status }}</p>
+      <p><strong>Descripción:</strong> {{ task.description }}</p>
+    </div>
+  </div>
+</div>

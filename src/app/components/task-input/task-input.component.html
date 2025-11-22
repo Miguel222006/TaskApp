@@ -1,0 +1,22 @@
+<!-- <p>task-input works!</p> -->
+<div class="input-container">
+  <input 
+    type="text" 
+    [(ngModel)]="taskName" 
+    placeholder="Ingrese el nombre de la tarea"
+    class="input-field">
+  
+  <input 
+    type="text" 
+    [(ngModel)]="taskStatus" 
+    placeholder="Ingrese el estado de la tarea"
+    class="input-field">
+  
+  <input 
+    type="text" 
+    [(ngModel)]="taskDescription" 
+    placeholder="Ingrese descripcion de la tarea"
+    class="input-field">
+  
+  <button (click)="addTask()" class="btn-create">Crear tarea</button>
+</div>
